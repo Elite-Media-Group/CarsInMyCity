@@ -2,7 +2,6 @@
 base = "artifacts/cars-in-my-city"
 command = "corepack enable && pnpm install --frozen-lockfile=false && pnpm run build"
 publish = "dist/public"
-edge_functions = "../../netlify/edge-functions"
 [build.environment]
 BASE_PATH = "/"
 PORT = "3000"
